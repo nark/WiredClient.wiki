@@ -12,9 +12,7 @@ Wired Client is a native Mac OS X client, designed using Cocoa. It features full
 
 ### 2. Installation
 
-To install Wired Client, download the latest version from [SourceForge.net](http://sourceforge.net/projects/wired2/files/). Unpack the archive, and drag the resulting file to any directory on the hard drive, for example, the Applications folder. 
-
-![Client App Icon](img/client-app.jpg)
+To install Wired Client, download the latest version from [GitHub.com](https://github.com/nark/WiredClient/releases). Unpack the archive, and drag the resulting file to any directory on the hard drive, for example, the Applications folder. 
 
 #### 2.1. Uninstallation
 
