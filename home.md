@@ -1,2 +1,2 @@
 * [[Wired Client for macOS]]
-* [[Wired Client for macOS]]
+* [[About Debug and Release builds]]
