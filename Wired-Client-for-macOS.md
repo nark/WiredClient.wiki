@@ -1,5 +1,3 @@
-# Wired Client for macOS
-
 Welcome to the WiredClient wiki where is regrouped knowledge and help articles about Wired Client.
 
 *Note: This page is currently more a getting started, not the complete documentation for Wired Client on Mac OS X. It presents the basics to setup a connection and will be updated over time.*
