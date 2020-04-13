@@ -4,5 +4,7 @@ The **Release** is the application version you use daily and which relies on man
 
 Both versions use different resources files, respectively located:
 
-* ~/Library/Preferences/fr.read-write.WiredClient.plist
-* ~/Library/Preferences/fr.read-write.WiredClientDebug.plist
+**Preferences:**
+
+* `~/Library/Preferences/fr.read-write.WiredClient.plist`
+* `~/Library/Preferences/fr.read-write.WiredClientDebug.plist`
