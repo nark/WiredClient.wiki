@@ -34,8 +34,6 @@ Double-click on a server in the Sidebar on the left to connect to it. You will s
 
 This connect window is also accessed using "Connect" on the connection menu (cmd + K). Enter a server hostname, and any login information needed. Most server accept a blank login via a guest account. Hit "Connect" to start the connection. 
 
-![Connect Screenshot](img/connect.png)
-
 One connect window is displayed per connection. To cancel a connection, hit "Cancel" or just close the window. If you become disconnected from a server, you can select "Reconnect" from the connection menu to bring up the connect window again and reconnect to the server. 
 
 To connect to a previously saved bookmark, select it from the bookmarks menu or double-click it in the Sidebar.
@@ -44,8 +42,6 @@ To connect to a previously saved bookmark, select it from the bookmarks menu or 
 
 Wired Client uses the Chat Window as the main window. The Chat Window regroups every resources and every features, organized around public chats bound to multiple connections.
 
-![ServerList Screenshot](../img/overview.png)
-
 #### The Toolbar 
 
 You can found a toolbar at the top of the window that provides many Wired features like *Boards*, *Messages*, *Files*, *Transfers*, *Settings*, etc.
@@ -53,8 +49,6 @@ You can found a toolbar at the top of the window that provides many Wired featur
 *Messages* and *Boards* toolbar items can show a numeric badge with the number of unread objects. The *Transfers* toolbar item can display the number of unfinished transfers.
 
 The toolbar has the particularity to host the server *Banner* image. Clicking on the banner show you the server info panel.
-
-![Server Info Screenshot](img/server_info.png)
 
 You can customize the toolbar using menu *View > Customize Toolbar…*
 
@@ -81,37 +75,3 @@ The Sidebar on the left provides Wired resources:
 * Bonjour Servers : local Wired servers available via Bonjour protocol
 * Bookmark Servers : favorite servers you can save and manage
 * Tracker Servers : trackers register Wired servers you can browse and connect
-
-![Sidebar Screenshot](img/serverlist.png)
-
-#### The User List
-
-#### The Public Chat
-
-### 5. Boards
-
-![Boards Screenshot](img/boards.png)
-
-### 6. Messages
-
-![Messages Screenshot](img/messages.png)
-
-### 7. Files
-
-![Files Screenshot](img/files.png)
-
-### 8. Transfers
-
-![Transfers Screenshot](img/transfers.png)
-
-### 9. Settings
-
-![Settings Screenshot](img/settings.png)
-
-### 10. Chat History
-
-![Chat History Screenshot](img/chat_history.png)
-
-### 11. Preferences
-
-![Preferences Screenshot](img/preferences.png)
