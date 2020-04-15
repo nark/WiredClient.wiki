@@ -9,6 +9,6 @@ This page describe what important resources files Wired Client is using locally,
         ~/Library/Preferences/fr.read-write.WiredClient.plist
         ~/Library/Preferences/fr.read-write.WiredClientDebug.plist # for the Debug build
 
-Password credentials are independently stored in your system Keychain.
+Password credentials are independently stored in your system **Keychain**.
 
-Wired Client also supports **Export/Import Bookmarks** features available in the Bookmark menu of the app.
+Wired Client also supports **Export/Import Bookmarks** features available in the **Bookmarks** menu of the app.
