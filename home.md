@@ -1,3 +1,3 @@
 * [[Wired Client for macOS]]
-* [[Backup Wired Client Resources]]
+* [[Wired Client Local Resources]]
 * [[About Debug and Release builds]]
