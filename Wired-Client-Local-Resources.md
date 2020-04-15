@@ -11,4 +11,4 @@ This page describe what important resources files Wired Client is using locally,
 
 Password credentials are independently stored in your system Keychain.
 
-Wired Client also supports Export/Import Bookmarks features available in the Bookmark menu of the app.
+Wired Client also supports **Export/Import Bookmarks** features available in the Bookmark menu of the app.
