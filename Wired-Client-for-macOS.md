@@ -22,7 +22,7 @@ To uninstall Wired Client, delete the file from where you installed it.
 
 In addition to the stable version, Read-Write.fr also distributes nightly builds of Wired Client. These builds, which are stampted as "Debug", provide a log console, are more verbose, and run against a differentiated preferences file (`~/Library/Preferences/fr.read-write.WiredClientDebug.plist`) to facilitate beta-testing. They also benefit of a dedicated software auto-update feed for your convenience. 
 
-* [[More About Debug and Release builds]]
+* [[About Debug and Release builds]]
 
 ### 3. Connect to a Servers
 
